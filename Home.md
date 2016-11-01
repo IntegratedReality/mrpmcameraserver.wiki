@@ -4,4 +4,5 @@
 Build settings→Header search path に追加  
 Build settings→Library search path に追加  
 Build phases→Link binary with librariesにdylibをドロップ  
-* ofxOpenCvが入ってないならそれも path に入れる
+
+ofxOpenCV が入っているならこれで動くはず
